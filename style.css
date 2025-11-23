@@ -1,0 +1,74 @@
+@import url(https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic);
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: linear-gradient(120deg,#BF124D,#fff,#76153C);
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.faq-container{
+    height: 600px;
+    width: 450px;
+    background-color: black;
+    color: white;
+    padding: 10px;
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.faq{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    border-bottom: 3px solid white;
+    border-top: 3px solid white;
+    padding: 10px;
+}
+
+.question{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3px;
+    gap: 10px;
+    font-weight: 900;
+}
+.material-symbols-outlined{
+    font-size: 1rem;
+   transform: rotate(90deg);
+   margin-top: 10px;
+   cursor: pointer;
+   font-weight: 800;
+}
+
+.material-symbols-outlined.active{
+     margin-bottom: 15px;
+   cursor: pointer;
+    transform: rotate(270deg);
+    font-weight: 800;
+}
+
+.answer{
+    font-weight: 500;
+    display: none;
+}
+
+.answer.active{
+    display: flex;
+}
